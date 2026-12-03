@@ -1,0 +1,74 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Sela Pay for Odoo</h2>
+        <h3 class="oe_slogan">Accept Libyan payment methods in LYD, on your shop, invoices and payment links</h3>
+        <p class="oe_mt32">
+            Sela Pay gathers the Libyan payment gateways behind one hosted payment page. With this module your
+            customer chooses <b>Sela Pay</b> at checkout, pays on the Sela Pay page with the bank or wallet they
+            use, and returns to Odoo with the order confirmed and the payment recorded.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">One method at checkout</h2>
+        <div class="oe_demo oe_picture oe_screenshot">
+            <img src="checkout_screenshot.png" alt="Sela Pay at the Odoo checkout">
+        </div>
+        <p class="oe_mt32">
+            The customer does not pick a bank inside Odoo. The Sela Pay page shows the methods you enabled in
+            your Sela Pay account, so a method you add later appears without touching Odoo.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Set up in three fields</h2>
+        <div class="oe_demo oe_picture oe_screenshot">
+            <img src="provider_screenshot.png" alt="Sela Pay provider settings in Odoo">
+        </div>
+        <ol class="oe_mt32">
+            <li>Paste your test access token, and your live token when you are ready.</li>
+            <li>Copy the Notification URL into your Sela Pay dashboard.</li>
+            <li>Publish the provider, and turn on Live to take real payments.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="oe_container oe_dark">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Orders are confirmed from the source</h2>
+        <div class="oe_demo oe_picture oe_screenshot">
+            <img src="confirmation_screenshot.png" alt="Order confirmed in Odoo after payment">
+        </div>
+        <ul class="oe_mt32">
+            <li>Odoo reads every payment back from the Sela Pay API before changing an order. A forged return
+                link or notification cannot mark an order as paid.</li>
+            <li>The order is confirmed even when the customer closes the browser after paying, through the
+                notification sent by Sela Pay.</li>
+            <li>The amount and currency are checked against the order before it is confirmed.</li>
+            <li>Test mode uses your test token: no real money moves.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Good to know</h2>
+        <ul>
+            <li>Currency: Libyan dinar (LYD). Minimum payment: 10 LYD.</li>
+            <li>Works on Odoo.sh and self-hosted Odoo. Odoo Online does not accept third-party Python modules.</li>
+            <li>Arabic translation included.</li>
+            <li>Data sent to Sela Pay: amount, currency, reference, and the customer's name, email and phone
+                when filled in. See the <a href="https://selapay.ly/legal/privacy">privacy policy</a>.</li>
+            <li>You need a Sela Pay merchant account:
+                <a href="https://pay.selapay.ly/merchant/register">open one for free</a>.</li>
+        </ul>
+        <p class="oe_mt32">
+            Documentation: <a href="https://pay.selapay.ly/docs/plugins/odoo">pay.selapay.ly/docs/plugins/odoo</a>
+            &middot; Support: <a href="mailto:admin@selapay.ly">admin@selapay.ly</a>
+        </p>
+    </div>
+</section>

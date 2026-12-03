@@ -1,0 +1,175 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* payment_sela
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 17:20+0000\n"
+"PO-Revision-Date: 2026-12-03 17:20+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_sela
+#: model:ir.module.module,summary:base.module_payment_sela
+msgid ""
+"Accept Libyan payment methods in LYD through the Sela Pay hosted payment "
+"page."
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,help:payment_sela.field_payment_provider__sela_webhook_url
+msgid ""
+"Add this address in Sela Pay > Settings > Integration tools > Notification "
+"addresses, so that orders are confirmed even when the customer closes the "
+"browser."
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__code
+msgid "Code"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__display_name
+#: model:ir.model.fields,field_description:payment_sela.field_payment_transaction__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__id
+#: model:ir.model.fields,field_description:payment_sela.field_payment_transaction__id
+msgid "ID"
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:ir.ui.view,arch_db:payment_sela.payment_provider_form
+msgid "Live Access Token"
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:ir.ui.view,arch_db:payment_sela.payment_provider_form
+msgid "Notification URL"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model,name:payment_sela.model_payment_provider
+msgid "Payment Provider"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.module.module,shortdesc:base.module_payment_sela
+msgid "Payment Provider: Sela Pay"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model,name:payment_sela.model_payment_transaction
+msgid "Payment Transaction"
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "Received data that do not match this transaction."
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "Received data with invalid payment status: %s."
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields.selection,name:payment_sela.selection__payment_provider__code__sela
+#: model:payment.method,name:payment_sela.payment_method_sela
+#: model:payment.provider,name:payment_sela.payment_provider_sela
+msgid "Sela Pay"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__sela_access_token
+msgid "Sela Pay Live Access Token"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__sela_webhook_url
+msgid "Sela Pay Notification URL"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,field_description:payment_sela.field_payment_provider__sela_test_access_token
+msgid "Sela Pay Test Access Token"
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "Sela Pay accepts amounts with at most two decimals. Round the total."
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "Sela Pay did not return a payment page."
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:ir.ui.view,arch_db:payment_sela.payment_provider_form
+msgid "Test Access Token"
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,help:payment_sela.field_payment_provider__sela_access_token
+msgid ""
+"The access token starting with sl_live_, from Sela Pay > Settings > "
+"Integration tools."
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,help:payment_sela.field_payment_provider__sela_test_access_token
+msgid ""
+"The access token starting with sl_test_. It is used while the provider is "
+"not live: no real money moves."
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "The payment failed at Sela Pay."
+msgstr ""
+
+#. module: payment_sela
+#. odoo-python
+#: code:addons/payment_sela/models/payment_transaction.py:0
+msgid "The payment was not completed (%s)."
+msgstr ""
+
+#. module: payment_sela
+#: model:ir.model.fields,help:payment_sela.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:payment.provider,auth_msg:payment_sela.payment_provider_sela
+msgid "Your payment has been authorized."
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:payment.provider,cancel_msg:payment_sela.payment_provider_sela
+msgid "Your payment has been cancelled."
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:payment.provider,pending_msg:payment_sela.payment_provider_sela
+msgid "Your payment has been processed but is waiting for approval."
+msgstr ""
+
+#. module: payment_sela
+#: model_terms:payment.provider,done_msg:payment_sela.payment_provider_sela
+msgid "Your payment has been processed."
+msgstr ""
