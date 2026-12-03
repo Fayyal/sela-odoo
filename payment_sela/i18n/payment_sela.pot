@@ -64,7 +64,7 @@ msgstr ""
 
 #. module: payment_sela
 #: model:ir.module.module,shortdesc:base.module_payment_sela
-msgid "Payment Provider: Sela Pay"
+msgid "Sela Pay Payment Provider"
 msgstr ""
 
 #. module: payment_sela

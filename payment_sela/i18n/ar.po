@@ -69,7 +69,7 @@ msgstr "مزوّد الدفع"
 
 #. module: payment_sela
 #: model:ir.module.module,shortdesc:base.module_payment_sela
-msgid "Payment Provider: Sela Pay"
+msgid "Sela Pay Payment Provider"
 msgstr "مزوّد الدفع: صلة باي"
 
 #. module: payment_sela
